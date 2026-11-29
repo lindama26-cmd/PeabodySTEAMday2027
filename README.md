@@ -43,3 +43,9 @@ No Google permissions are changed by this website. The slide deck, schedule shee
 ## Validation
 
 Checked at mobile (390px) and desktop (1440px) widths: all five pages, local assets, horizontal overflow, combined schedule filters, classroom rotation, no-results messages, reset controls, volunteer filters, activity filters, and mobile menu/keyboard behavior.
+
+## Visual style
+
+The current palette is inspired by KiwiCo: green, blue, yellow, raspberry, turquoise, and lavender. The original STEAM illustration frame has a coordinated recolored version in `assets/steam-illustrations-kiwi.png`.
+
+The site uses self-hosted Libre Franklin under its included SIL Open Font License. This is a freely available alternative in the Franklin Gothic tradition; the exclusive MoMA Sans font is not included.

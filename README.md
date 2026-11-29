@@ -11,7 +11,7 @@ STEAM Day is Wednesday, February 17, 2027. The site is a responsive, static webs
 - **Volunteer:** 22 role groups from the supplied sign-up sheet, filterable by grade, role, activity location, and session/time. Sign-ups happen in the linked Google Sheet. Counts are a planning snapshot, not live availability.
 - **Activity ideas:** eight suggested activities with subject filters, materials, instructions, and discussion prompts. These are inspiration, not confirmed event stations.
 
-The original Peabody logo is used throughout. Pages adapt to phones, tablets, and desktop screens. The home video has native playback, audio, and fullscreen controls; it does not autoplay.
+The original Peabody logo is used throughout. Pages adapt to phones, tablets, and desktop screens. The home video has native playback, audio, and fullscreen controls; it autoplays once per home-page load with sound muted; visitors can turn sound on or replay using the controls.
 
 ## Preview
 

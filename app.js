@@ -48,3 +48,33 @@ for (const group of document.querySelectorAll('.data-filter-group')) {
   });
   applyFilters();
 }
+
+// Google Slides may scroll its focused frame into view on each slide change.
+// Cancel only upward jumps to the frame's top; leave ordinary scrolling alone.
+const slideFrame = document.querySelector('.presentation-frame iframe');
+if (slideFrame) {
+  let previousY = window.scrollY;
+  let userScrollUntil = 0;
+  const noteUserScroll = () => { userScrollUntil = performance.now() + 500; };
+  window.addEventListener('wheel', noteUserScroll, { passive: true });
+  window.addEventListener('touchmove', noteUserScroll, { passive: true });
+  window.addEventListener('keydown', event => {
+    if (['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' '].includes(event.key)) noteUserScroll();
+  });
+  window.addEventListener('pointerdown', event => {
+    if (event.clientX >= document.documentElement.clientWidth) noteUserScroll();
+  }, { passive: true });
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    const frameTop = slideFrame.getBoundingClientRect().top + y;
+    const topPadding = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+    const slideJump = document.activeElement === slideFrame &&
+      performance.now() > userScrollUntil && previousY - y > 48 &&
+      y >= Math.max(0, frameTop - topPadding) - 2 && y <= frameTop + 12;
+    if (slideJump) {
+      window.scrollTo({ top: previousY, left: window.scrollX, behavior: 'instant' });
+      return;
+    }
+    previousY = y;
+  }, { passive: true });
+}

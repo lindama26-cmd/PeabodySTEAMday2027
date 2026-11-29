@@ -42,7 +42,7 @@ No Google permissions are changed by this website. The slide deck, schedule shee
 
 ## Validation
 
-Checked at mobile (390px) and desktop (1440px) widths: all five pages, local assets, horizontal overflow, combined schedule filters, classroom rotation, no-results messages, reset controls, volunteer filters, activity filters, and mobile menu/keyboard behavior.
+Checked at mobile (390px) and desktop (1440px) widths: all five pages, local assets, horizontal overflow, combined schedule filters, classroom rotation, no-results messages, reset controls, volunteer filters, activity filters, and always-visible mobile navigation.
 
 ## Visual style
 

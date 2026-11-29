@@ -49,32 +49,42 @@ for (const group of document.querySelectorAll('.data-filter-group')) {
   applyFilters();
 }
 
-// Google Slides may scroll its focused frame into view on each slide change.
-// Cancel only upward jumps to the frame's top; leave ordinary scrolling alone.
+// Preserve the reading position while Google Slides moves focus between slides.
+// Wheel, touch, keyboard, and scrollbar input on the page release the guard.
 const slideFrame = document.querySelector('.presentation-frame iframe');
 if (slideFrame) {
-  let previousY = window.scrollY;
+  let position = { left: window.scrollX, top: window.scrollY };
   let userScrollUntil = 0;
-  const noteUserScroll = () => { userScrollUntil = performance.now() + 500; };
-  window.addEventListener('wheel', noteUserScroll, { passive: true });
-  window.addEventListener('touchmove', noteUserScroll, { passive: true });
+  let checkFrame = 0;
+  const rememberPosition = () => {
+    position = { left: window.scrollX, top: window.scrollY };
+  };
+  const noteUserScroll = () => {
+    userScrollUntil = performance.now() + 1200;
+    rememberPosition();
+  };
+  slideFrame.addEventListener('pointerenter', () => {
+    userScrollUntil = 0;
+    rememberPosition();
+  });
+  window.addEventListener('wheel', noteUserScroll, { passive: true, capture: true });
+  window.addEventListener('touchmove', noteUserScroll, { passive: true, capture: true });
   window.addEventListener('keydown', event => {
     if (['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' '].includes(event.key)) noteUserScroll();
-  });
-  window.addEventListener('pointerdown', event => {
-    if (event.clientX >= document.documentElement.clientWidth) noteUserScroll();
-  }, { passive: true });
+  }, true);
+  window.addEventListener('pointerdown', noteUserScroll, { passive: true, capture: true });
   window.addEventListener('scroll', () => {
-    const y = window.scrollY;
-    const frameTop = slideFrame.getBoundingClientRect().top + y;
-    const topPadding = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
-    const slideJump = document.activeElement === slideFrame &&
-      performance.now() > userScrollUntil && previousY - y > 48 &&
-      y >= Math.max(0, frameTop - topPadding) - 2 && y <= frameTop + 12;
-    if (slideJump) {
-      window.scrollTo({ top: previousY, left: window.scrollX, behavior: 'instant' });
-      return;
-    }
-    previousY = y;
+    // Wait until focus has settled: some browsers scroll before focusing the frame.
+    if (checkFrame) return;
+    checkFrame = requestAnimationFrame(() => {
+      checkFrame = 0;
+      if (document.activeElement === slideFrame && performance.now() > userScrollUntil) {
+        if (window.scrollY !== position.top || window.scrollX !== position.left) {
+          window.scrollTo({ ...position, behavior: 'instant' });
+        }
+      } else {
+        rememberPosition();
+      }
+    });
   }, { passive: true });
 }

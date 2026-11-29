@@ -38,7 +38,7 @@ No Google permissions are changed by this website. The slide deck, schedule shee
 - Schedule cards are in `schedule.html`. Update their `data-grade`, `data-room`, and `data-session` attributes along with the displayed text so filters remain accurate. `schedule-data.json` is a companion copy of the schedule data; the current pages do not fetch it at runtime.
 - Volunteer role cards are in `volunteer.html`. Change their displayed counts and filter attributes when assignments change. Only the K–2 Math Festival has confirmed session information in the supplied draft; other locations and times are marked to be arranged.
 - Update the Google links in `about.html`, `schedule.html`, and `volunteer.html` if the source documents change.
-- Replace `assets/steam-day-2026.mp4` to change the home video; update its description and poster as needed.
+- Replace `assets/steam-day-2026-smooth.mp4` to change the home video; update its description and poster as needed.
 
 ## Validation
 
@@ -49,3 +49,5 @@ Checked at mobile (390px) and desktop (1440px) widths: all five pages, local ass
 The current palette is inspired by KiwiCo: green, blue, yellow, raspberry, turquoise, and lavender. The original STEAM illustration frame has a coordinated recolored version in `assets/steam-illustrations-kiwi.png`.
 
 The site uses self-hosted Libre Franklin under its included SIL Open Font License. This is a freely available alternative in the Franklin Gothic tradition; the exclusive MoMA Sans font is not included.
+
+The highlight video uses fixed photo framing and clean cross-dissolves, preserving all 84 photos, the original instrumental soundtrack, and the closing volunteer thank-you collage.

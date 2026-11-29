@@ -50,28 +50,38 @@ html,body,button,input,select,textarea,summary{font-family:Rubik,sans-serif}
 @media(max-width:370px){.welcome{padding-inline:19px}.headline-school{font-size:27px}.volunteer-cta{font-size:11px;padding-inline:13px;gap:9px}.brand{font-size:15px}}
 video,video *{font-family:Rubik,sans-serif}
 
-/* Brighter colors, bold Rubik lettering, and a tighter event heading. */
-:root{--blue:#6541a0;--ink:#49325f;--muted:#6a5a76;--coral:#eb2f61;--aqua:#00a2c4;--orange:#eb2f61;--peach:#ffdcdf;--mint:#c7eff5;--yellow:#ffcd24;--butter:#ffe897;--lilac:#e7d8ff}
-.welcome{min-height:395px;padding:42px 190px 40px}
-.welcome h1{font-weight:800;line-height:1.01;letter-spacing:-.045em;font-size:clamp(49px,5.2vw,74px)}
-.steam-word{gap:0;letter-spacing:-.065em;font-weight:900}
-.steam-word span:nth-child(1){color:#e32353}
-.steam-word span:nth-child(2){color:#0085a6}
-.steam-word span:nth-child(3){color:#c96500}
-.steam-word span:nth-child(4){color:#823de0}
-.steam-word span:nth-child(5){color:#008356}
-.headline-school{margin-top:4px;font-weight:800;letter-spacing:-.045em;line-height:1.06;color:#7541bb}
-.welcome-tagline{margin:15px 0 0;font-size:18px;color:#66536e}
+/* Clean, high-energy color and open headline spacing. */
+:root{--blue:#2959f5;--ink:#253248;--muted:#617086;--coral:#ea25ad;--aqua:#00a9dc;--orange:#ea25ad;--peach:#f5eaff;--mint:#e5f8ff;--yellow:#e5ff69;--butter:#f4ffd4;--lilac:#eee8ff;--line:#e2e8f0}
+.welcome{min-height:395px;padding:42px 175px 40px}
+.welcome h1{font-weight:750;line-height:1.07;letter-spacing:.005em;word-spacing:.04em;font-size:clamp(47px,5vw,72px)}
+.steam-word{gap:.02em;letter-spacing:.025em;font-weight:800}
+.steam-word span:nth-child(1){color:#2959f5}
+.steam-word span:nth-child(2){color:#008eCA}
+.steam-word span:nth-child(3){color:#e122ad}
+.steam-word span:nth-child(4){color:#7b3ff2}
+.steam-word span:nth-child(5){color:#2959f5}
+.headline-school{margin-top:9px;font-weight:700;letter-spacing:.005em;line-height:1.12;color:#6140ed}
+.welcome-tagline{margin:17px 0 0;font-size:18px;color:#617086;letter-spacing:0}
 .welcome-actions{margin-top:21px}
-.volunteer-cta{background:#dc2053;color:#fff;font-size:14px;font-weight:700;padding:14px 22px;box-shadow:0 4px 0 #b91445}
-.volunteer-cta:hover{background:#bc1746;color:#fff;box-shadow:0 5px 0 #981039}
-.header nav a[aria-current=page],.header nav a:hover[aria-current=page]{background:#ffcf29;color:#49325f}
-.brand-sub{letter-spacing:.025em;word-spacing:0;margin-top:4px}.brand-sub b{margin-left:2px}
-.feature-card.peach{background:#ffdcdf}.feature-card.mint{background:#bfeef5}.feature-card.butter{background:#ffe897}
-.feature-card.peach .card-doodle{color:#da2356}.feature-card.mint .card-doodle{color:#007b99}.feature-card.butter .card-doodle{color:#7940c4}
-.button:not(.volunteer-cta):not(.light){background:#ffcf29;color:#49325f}.button:not(.volunteer-cta):not(.light):hover{background:#ffbd0a}
-.filter.selected,.filter:hover{background:#ffcf29;border-color:#ffcf29}.video-frame{border-color:#e4d7fa}
-.subjects>div>span:nth-child(1){background:#ffcdd7}.subjects>div>span:nth-child(2),.subjects>div>span:nth-child(5){background:#b5eaf4}.subjects>div>span:nth-child(3){background:#ffe287}.subjects>div>span:nth-child(4){background:#e2ceff}
-@media(max-width:1050px){.welcome{min-height:365px;padding:36px 115px}.welcome h1{font-size:58px}.welcome-tagline{font-size:16px}}
-@media(max-width:740px){.welcome{min-height:325px;padding:35px 24px 30px;background-size:auto 380px;background-position:center 42%}.welcome h1{font-size:40px;line-height:1.03}.headline-school{font-size:29px;line-height:1.1;margin-top:5px}.welcome-tagline{font-size:13px;margin:14px 0 0}.welcome-actions{margin-top:20px}.volunteer-cta{font-size:12px;padding:12px 16px;gap:12px}.brand-sub{font-size:8px;letter-spacing:.025em;margin-top:4px}.brand-sub b{margin-left:2px}}
-@media(max-width:370px){.welcome{padding-inline:18px}.welcome h1{font-size:37px}.headline-school{font-size:26px}.volunteer-cta{font-size:11px;padding-inline:13px;gap:9px}}
+.volunteer-cta{background:#2959f5;color:#fff;font-size:14px;font-weight:600;padding:14px 22px;box-shadow:none;letter-spacing:.005em}
+.volunteer-cta:hover{background:#1741d4;color:#fff;box-shadow:none}
+.brand,.school-name{letter-spacing:.005em;font-weight:600}.school-name{max-width:350px}
+.header nav a{letter-spacing:.01em;font-weight:600}
+.header nav a[aria-current=page],.header nav a:hover[aria-current=page]{background:#e5ff69;color:#253248}
+.header nav a:hover{background:#eff4ff}
+.brand-sub{letter-spacing:.10em;word-spacing:.03em;margin-top:5px}.brand-sub b{margin-left:3px}
+.feature-card.peach{background:#f5eaff}.feature-card.mint{background:#e5f8ff}.feature-card.butter{background:#f4ffd4}
+.feature-card.peach .card-doodle{color:#7b3ff2}.feature-card.mint .card-doodle{color:#008eca}.feature-card.butter .card-doodle{color:#2959f5}
+.button:not(.volunteer-cta):not(.light){background:#2959f5;color:white}.button:not(.volunteer-cta):not(.light):hover{background:#1741d4;color:white}
+.button.light{background:white;color:#2959f5;border-color:#cfdbff}.button.light:hover{background:#eff4ff}
+.filter.selected,.filter:hover{background:#e5ff69;border-color:#e5ff69;color:#253248}.video-frame{border-color:#e9efff}
+.subjects>div>span:nth-child(1){background:#eee8ff}.subjects>div>span:nth-child(2),.subjects>div>span:nth-child(5){background:#e0f6ff}.subjects>div>span:nth-child(3){background:#efffc5}.subjects>div>span:nth-child(4){background:#fde7f8}
+.site-footer{background:#f3f8ff;border-color:#e6edfa}.footer-bottom{border-color:#dfe8f6;color:#617086}.footer-simple p{color:#617086}
+.page-hero .eyebrow{color:#6140ed}.data-filters{background:#f8faff;border-color:#e5ebf7}.data-filters select{border-color:#ced9ee}
+.schedule-card,.opportunity,.idea-card{border-color:#dfe7f4}.schedule-card .class-name{color:#4e6080}
+.schedule-card .session-tag{background:#e5f8ff;color:#253248}.schedule-card:nth-child(3n+2) .session-tag{background:#efffc5}.schedule-card:nth-child(3n) .session-tag{background:#eee8ff}
+.planning-note,.notice{background:#f5ffdf;border-color:#e4efc6}.opportunity-count{background:#eee8ff}.opportunity:nth-child(3n+2) .opportunity-count{background:#efffc5}.opportunity:nth-child(3n) .opportunity-count{background:#e5f8ff}
+@media(max-width:1050px){.welcome{min-height:365px;padding:36px 100px}.welcome h1{font-size:56px}.welcome-tagline{font-size:16px}.school-name{max-width:240px}}
+@media(max-width:740px){.welcome{min-height:335px;padding:35px 22px 30px;background-size:auto 390px;background-position:center 42%}.welcome h1{font-size:37px;line-height:1.08;letter-spacing:.005em}.headline-school{font-size:27px;line-height:1.15;margin-top:9px;letter-spacing:.005em}.welcome-tagline{font-size:13px;margin:15px 0 0}.welcome-actions{margin-top:20px}.volunteer-cta{font-size:12px;padding:12px 16px;gap:12px}.school-name{max-width:200px;letter-spacing:.005em}.brand-sub{font-size:8px;letter-spacing:.08em;margin-top:4px}.brand-sub b{margin-left:3px}}
+@media(max-width:390px){.school-name{max-width:178px}.brand{font-size:15px}}
+@media(max-width:370px){.welcome{padding-inline:16px}.welcome h1{font-size:34px}.headline-school{font-size:24px}.volunteer-cta{font-size:11px;padding-inline:13px;gap:9px}}

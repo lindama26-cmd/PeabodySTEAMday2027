@@ -38,7 +38,7 @@ No Google permissions are changed by this website. The slide deck, schedule shee
 - Schedule cards are in `schedule.html`. Update their `data-grade`, `data-room`, and `data-session` attributes along with the displayed text so filters remain accurate. `schedule-data.json` is a companion copy of the schedule data; the current pages do not fetch it at runtime.
 - Volunteer role cards are in `volunteer.html`. Change their displayed counts and filter attributes when assignments change. Only the K–2 Math Festival has confirmed session information in the supplied draft; other locations and times are marked to be arranged.
 - Update the Google links in `about.html`, `schedule.html`, and `volunteer.html` if the source documents change.
-- Replace `assets/steam-day-2026-calm.mp4` to change the home video; update its description and poster as needed.
+- The home video uses `assets/steam-day-2026-mobile.mp4` at widths up to 1024px and `assets/steam-day-2026-calm.mp4` on larger screens. Keep both copies in sync when updating the montage; its poster is `assets/video-poster-mobile.webp`.
 
 ## Validation
 
@@ -51,3 +51,9 @@ The current palette is inspired by KiwiCo: green, blue, yellow, raspberry, turqu
 The site uses self-hosted Libre Franklin under its included SIL Open Font License. This is a freely available alternative in the Franklin Gothic tradition; the exclusive MoMA Sans font is not included.
 
 The 30-second highlight video shows 36 selected photos in 12 groups, with fixed framing, approximately 2.2 seconds per group, and gentle 0.7-second cross-dissolves. It retains the original instrumental soundtrack and closing volunteer thank-you collage.
+
+## Mobile experience
+
+All five navigation links remain visible in a compact sticky header. Mobile text, buttons, native selects, filter chips, and expandable ideas have larger type and touch targets. Schedule classroom buttons include teacher names; volunteer grade buttons update results in one tap. Tap a selected shortcut again to clear it, or use Reset filters to clear all fields. Schedule and volunteer selections are remembered separately in session storage for the current browser tab. Filtering still works if storage is unavailable; without JavaScript, the original native selects remain visible.
+
+The 960×540 mobile video retains the same 30-second cut, slow dissolves, instrumental audio, thank-you ending, muted inline autoplay, native playback controls, and no loop. It is approximately 4.6 MB rather than 15.5 MB. WebP artwork and photographs reduce image downloads; noncritical photos and the slide viewer load lazily. Per-page social metadata uses the shared `assets/steam-day-social.jpg` preview image. Google and social app policies still control embedded-content access and autoplay permission.

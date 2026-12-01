@@ -293,3 +293,9 @@ html:has(.role-dialog[open]){overflow:hidden;scrollbar-gutter:stable}
 .festival-link{min-height:50px}
 @media(max-width:900px){.festival{padding:0 0 24px}.festival-card{padding:23px 21px;border-radius:18px;border-left-width:5px}.festival-kicker{font-size:12px;margin-bottom:11px}.festival h2{font-size:28px;line-height:1.18;margin-bottom:14px}.festival-copy{font-size:16px;line-height:1.6;margin-bottom:20px}.festival-link{width:100%;font-size:14px;padding:12px 17px}}
 @media(max-width:350px){.festival-card{padding:20px 17px}.festival h2{font-size:25px}}
+
+.festival-note{margin-bottom:28px}
+.festival-note p{margin:0;padding:17px 21px;background:#e7f7ee;border-left:4px solid #008549;border-radius:12px;color:#444;font-size:17px;line-height:1.65}
+.festival-note strong{color:#008549}
+.festival-note a{color:#1d5fbf;font-weight:600;text-decoration-thickness:1.5px;text-underline-offset:3px}
+@media(max-width:900px){.festival-note{margin-bottom:25px}.festival-note p{font-size:16px;padding:16px 17px;line-height:1.65}}

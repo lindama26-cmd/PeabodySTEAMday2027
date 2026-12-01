@@ -262,3 +262,24 @@ main{padding-bottom:env(safe-area-inset-bottom)}
 [data-group="schedule"] .quick-choice{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px}
 .quick-help{font-size:11px;line-height:1.2;font-weight:400;white-space:normal;overflow-wrap:normal}
 @media(min-width:901px){[data-group="schedule"] .data-filters{grid-template-columns:repeat(2,minmax(0,1fr)) auto}.four-filters{grid-template-columns:repeat(3,minmax(0,1fr)) auto}}
+
+/* Short, readable role summaries that fit a phone without an inner scroll area. */
+.role-overview{padding:0 0 32px}
+.role-overview h2{font-size:27px;line-height:1.25;color:#1d5fbf;letter-spacing:-.025em;margin:0 0 17px}
+.role-buttons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:720px}
+.role-open{font:inherit;font-size:16px;font-weight:650;min-height:54px;padding:12px;border:1px solid transparent;border-radius:14px;color:#444;cursor:pointer}
+.role-lead{background:#e7f7ee}.role-assistant{background:#e3f6f9}.role-chaperone{background:#fff4d0}
+.role-open:hover{border-color:#1d5fbf}
+.role-dialog{box-sizing:border-box;width:min(540px,calc(100vw - 28px));max-width:none;max-height:calc(100dvh - 28px - env(safe-area-inset-top) - env(safe-area-inset-bottom));margin:auto;padding:22px 24px 25px;border:0;border-radius:22px;background:#fff;color:#444;box-shadow:0 20px 80px #14384f40}
+.role-dialog::backdrop{background:#173c5b70;backdrop-filter:blur(3px)}
+.role-dialog-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:13px}
+.role-dialog h2{font-size:29px;line-height:1.15;letter-spacing:-.03em;color:#1d5fbf;margin:0}
+.role-dialog form{margin:0;flex:none}
+.role-close{display:flex;align-items:center;justify-content:center;width:44px;height:44px;min-height:44px;padding:0;border:0;border-radius:50%;background:#f0f5f7;color:#444;font:inherit;font-size:30px;line-height:1;cursor:pointer}
+.role-summary{padding:0 0 0 19px;margin:0;display:grid;gap:12px;font-size:16px;line-height:1.5}
+.role-summary li{padding-left:3px}
+.role-summary li::marker{color:#008549}
+html:has(.role-dialog[open]){overflow:hidden;scrollbar-gutter:stable}
+@media(max-width:600px){.role-overview{padding-bottom:25px}.role-overview h2{font-size:23px;margin-bottom:14px}.role-buttons{gap:8px}.role-open{font-size:14px;min-height:52px;padding:10px 5px;border-radius:12px}.role-dialog{padding:16px 18px 20px;border-radius:18px}.role-dialog h2{font-size:26px}.role-summary{font-size:15px;line-height:1.4;gap:10px}.role-dialog-heading{margin-bottom:12px}}
+@media(max-width:350px){.role-open{font-size:13px}.role-dialog{padding:13px 15px 17px}.role-summary{font-size:14px;line-height:1.4;gap:9px}.role-dialog h2{font-size:25px}}
+@media(max-height:500px) and (min-width:480px){.role-dialog{width:min(840px,calc(100vw - 28px));padding:12px 20px 17px;border-radius:16px}.role-dialog-heading{margin-bottom:9px}.role-dialog h2{font-size:25px}.role-summary{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:30px;row-gap:10px;font-size:14px;line-height:1.4}}

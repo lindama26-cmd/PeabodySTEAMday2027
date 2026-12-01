@@ -139,3 +139,30 @@ if (slideFrame) {
     });
   }, { passive: true });
 }
+
+// Native dialogs handle focus containment, background interaction, and Escape.
+for (const trigger of document.querySelectorAll('[data-role-dialog]')) {
+  const dialog = document.getElementById(trigger.dataset.roleDialog);
+  if (!(dialog instanceof HTMLDialogElement)) continue;
+  trigger.addEventListener('click', () => {
+    if (!dialog.open) dialog.showModal();
+  });
+  dialog.addEventListener('close', () => trigger.focus({ preventScroll: true }));
+  dialog.addEventListener('keydown', event => {
+    if (event.key !== 'Tab') return;
+    const controls = Array.from(dialog.querySelectorAll('a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex="0"]'));
+    const first = controls[0];
+    const last = controls[controls.length - 1];
+    if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
+  });
+  dialog.addEventListener('click', event => {
+    const bounds = dialog.getBoundingClientRect();
+    if (event.target === dialog && (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom)) dialog.close();
+  });
+}

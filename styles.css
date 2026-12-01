@@ -283,3 +283,13 @@ html:has(.role-dialog[open]){overflow:hidden;scrollbar-gutter:stable}
 @media(max-width:600px){.role-overview{padding-bottom:25px}.role-overview h2{font-size:23px;margin-bottom:14px}.role-buttons{gap:8px}.role-open{font-size:14px;min-height:52px;padding:10px 5px;border-radius:12px}.role-dialog{padding:16px 18px 20px;border-radius:18px}.role-dialog h2{font-size:26px}.role-summary{font-size:15px;line-height:1.4;gap:10px}.role-dialog-heading{margin-bottom:12px}}
 @media(max-width:350px){.role-open{font-size:13px}.role-dialog{padding:13px 15px 17px}.role-summary{font-size:14px;line-height:1.4;gap:9px}.role-dialog h2{font-size:25px}}
 @media(max-height:500px) and (min-width:480px){.role-dialog{width:min(840px,calc(100vw - 28px));padding:12px 20px 17px;border-radius:16px}.role-dialog-heading{margin-bottom:9px}.role-dialog h2{font-size:25px}.role-summary{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:30px;row-gap:10px;font-size:14px;line-height:1.4}}
+
+/* A lightweight introduction to the all-grades math festival. */
+.festival{padding:4px 0 32px}
+.festival-card{background:#e7f7ee;border:1px solid #ccebd9;border-left:6px solid #008549;border-radius:22px;padding:32px 38px}
+.festival-kicker{font-size:13px;font-weight:700;line-height:1.4;color:#008549;letter-spacing:.035em;margin:0 0 12px}
+.festival h2{font-size:clamp(28px,3.2vw,42px);line-height:1.15;letter-spacing:-.03em;color:#1d5fbf;margin:0 0 16px}
+.festival-copy{font-size:18px;line-height:1.65;max-width:800px;margin:0 0 23px;color:#444}
+.festival-link{min-height:50px}
+@media(max-width:900px){.festival{padding:0 0 24px}.festival-card{padding:23px 21px;border-radius:18px;border-left-width:5px}.festival-kicker{font-size:12px;margin-bottom:11px}.festival h2{font-size:28px;line-height:1.18;margin-bottom:14px}.festival-copy{font-size:16px;line-height:1.6;margin-bottom:20px}.festival-link{width:100%;font-size:14px;padding:12px 17px}}
+@media(max-width:350px){.festival-card{padding:20px 17px}.festival h2{font-size:25px}}

@@ -60,7 +60,7 @@ The 960×540 mobile video retains the same 30-second cut, slow dissolves, instru
 
 ## Volunteer role summaries
 
-The Volunteer page has Leads, Assistants, and Chaperones buttons above the introductory photo. Each opens a native modal dialog with a concise responsibility summary based on the supplied slides. Summaries fit without inner scrolling at tested sizes down to 320×480 and in 568×320 landscape. Short landscape screens use two columns. Dialogs support the close button, Escape, backdrop dismissal, focus containment, and return focus to the opening button.
+The Volunteer page has Leads, Assistants, and Chaperones buttons near the top of the page. Each opens a native modal dialog with a concise responsibility summary based on the supplied slides. Summaries fit without inner scrolling at tested sizes down to 320×480 and in 568×320 landscape. Short landscape screens use two columns. Dialogs support the close button, Escape, backdrop dismissal, focus containment, and return focus to the opening button.
 
 ## Shared activity archive
 

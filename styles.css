@@ -299,3 +299,21 @@ html:has(.role-dialog[open]){overflow:hidden;scrollbar-gutter:stable}
 .festival-note strong{color:#008549}
 .festival-note a{color:#1d5fbf;font-weight:600;text-decoration-thickness:1.5px;text-underline-offset:3px}
 @media(max-width:900px){.festival-note{margin-bottom:25px}.festival-note p{font-size:16px;padding:16px 17px;line-height:1.65}}
+
+/* Archive ideas use lightweight text cards and can span several STEAM categories. */
+.ideas-group-title{font-size:28px;line-height:1.25;color:#1d5fbf;letter-spacing:-.025em;margin:28px 0 20px}
+.archive-folder-link{display:inline-flex;align-items:center;gap:15px;min-height:48px;font-size:15px;line-height:1.4;font-weight:600;color:#1d5fbf;margin:0 0 7px}
+.archive-card{border-top:4px solid #1d5fbf}
+.archive-card .idea-copy{padding:24px;display:flex;flex-direction:column;height:100%}
+.archive-tags{display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:12px}
+.archive-tags span{font-size:12px;line-height:1.4;font-weight:650;color:#444}
+.archive-meta{font-size:13px!important;line-height:1.5!important;color:#62676b;margin-bottom:11px}
+.archive-card .idea-copy h2{font-size:26px;line-height:1.2;margin-bottom:12px}
+.archive-card .idea-copy>p:not(.archive-meta){font-size:16px;line-height:1.6;margin-bottom:15px}
+.archive-card details{margin-bottom:10px}
+.archive-card summary{font-size:15px;min-height:48px;padding:12px 0}
+.archive-source{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;margin-top:auto;padding:10px 0;font-size:14px;line-height:1.4;font-weight:650;color:#1d5fbf;text-underline-offset:4px}
+.archive-source .sr-only{position:absolute}
+.archive-science{border-top-color:#008549}.archive-engineering{border-top-color:#f7cf1c}.archive-art{border-top-color:#db2d56}.archive-math{border-top-color:#5bc6ce}
+.archive-grid{margin-bottom:35px}
+@media(max-width:900px){.ideas-group-title{font-size:25px;margin:25px 0 18px}.archive-card .idea-copy{padding:21px}.archive-card .idea-copy h2{font-size:25px}.archive-folder-link{font-size:14px}.archive-meta{font-size:14px!important}.archive-source{font-size:14px}}

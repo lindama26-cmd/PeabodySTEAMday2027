@@ -10,7 +10,7 @@ ideaFilters.forEach(button => button.addEventListener('click', () => {
     item.setAttribute('aria-pressed', String(active));
   });
   ideas.forEach(card => {
-    const visible = category === 'all' || card.dataset.category === category;
+    const visible = category === 'all' || (card.dataset.category || '').split(/\s+/).includes(category);
     card.hidden = !visible;
     if (visible) count++;
   });

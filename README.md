@@ -35,7 +35,7 @@ No Google permissions are changed by this website. The slide deck, schedule shee
 ## Updating content
 
 - Update page text directly in the corresponding HTML file.
-- Schedule cards are in `schedule.html`. Update their `data-grade`, `data-room`, and `data-session` attributes along with the displayed text so filters remain accurate. `schedule-data.json` is a companion copy of the schedule data; the current pages do not fetch it at runtime.
+- `schedule.html` intentionally shows only “Stay tuned. Schedules will be available in early February, 2027.” The earlier draft is retained in `schedule-data.json` for future planning and is not displayed on the page.
 - Volunteer role cards are in `volunteer.html`. Change their displayed counts and filter attributes when assignments change. Only the K–2 Math Festival has confirmed session information in the supplied draft; other locations and times are marked to be arranged.
 - Update the Google links in `about.html`, `schedule.html`, and `volunteer.html` if the source documents change.
 - The home video uses `assets/steam-day-2026-mobile.mp4` at widths up to 1024px and `assets/steam-day-2026-calm.mp4` on larger screens. Keep both copies in sync when updating the montage; its poster is `assets/video-poster-mobile.webp`.
@@ -61,3 +61,7 @@ The 960×540 mobile video retains the same 30-second cut, slow dissolves, instru
 ## Volunteer role summaries
 
 The Volunteer page has Leads, Assistants, and Chaperones buttons above the introductory photo. Each opens a native modal dialog with a concise responsibility summary based on the supplied slides. Summaries fit without inner scrolling at tested sizes down to 320×480 and in 568×320 landscape. Short landscape screens use two columns. Dialogs support the close button, Escape, backdrop dismissal, focus containment, and return focus to the opening button.
+
+## Shared activity archive
+
+The Activity ideas page includes 16 summarized project plans and 10 additional suggestions from the shared Project Archive & Suggestions folder, alongside the original 8 ideas (34 total). Cards retain source grade ranges and direct plan/resource links. Some activities appear under more than one STEAM category; `data-category` supports a space-separated list and the category buttons count each matching card once. The archive summaries omit historical scheduling instructions. One deleted shortcut, “Grade K-2: Bouncy Balls,” could not be read and is not included. The resource list’s duplicate ice-cream and LEGO bridge suggestions are covered by their dedicated project cards.

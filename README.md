@@ -36,7 +36,7 @@ No Google permissions are changed by this website. The slide deck, schedule shee
 
 - Update page text directly in the corresponding HTML file.
 - `schedule.html` intentionally shows only “Stay tuned. Schedules will be available in early February, 2027.” The earlier draft is retained in `schedule-data.json` for future planning and is not displayed on the page.
-- Volunteer role cards are in `volunteer.html`. Change their displayed counts and filter attributes when assignments change. Only the K–2 Math Festival has confirmed session information in the supplied draft; other locations and times are marked to be arranged.
+- `volunteer.html` ends with the Leads, Assistants, and Chaperones responsibility buttons. The grade/role/location/session filters and opportunity listings have been removed; the main sign-up button still links to the official sheet.
 - Update the Google links in `about.html`, `schedule.html`, and `volunteer.html` if the source documents change.
 - The home video uses `assets/steam-day-2026-mobile.mp4` at widths up to 1024px and `assets/steam-day-2026-calm.mp4` on larger screens. Keep both copies in sync when updating the montage; its poster is `assets/video-poster-mobile.webp`.
 
@@ -73,3 +73,5 @@ All 34 ideas use whole-card links with one visual, a title, a short description,
 Pictures are extracted from the original shared files wherever those files contain a picture: 15 of the 16 project plans. Forces and the 10 suggestions in the image-free resource list use lightweight SVG illustrations. The 8 existing planning ideas retain their original STEAM Day photos. Unknown grades are labeled “Grade not specified.” Source images are resized and converted to WebP, retaining their original artwork. The shared files themselves are not copied into the repository.
 
 Edit `idea-catalog.json`, then run `python3 scripts/build-idea-cards.py` to rebuild the static card grid and dialogs in `activity-ideas.html`. Images are stored in `assets/ideas/`; each record includes image provenance. The build uses only the Python standard library and escapes text and link values when generating HTML.
+
+The Volunteer page has been simplified to the event introduction, sign-up link, and three role-description buttons. Its earlier filter controls and opportunity counts are no longer displayed.

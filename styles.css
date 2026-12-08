@@ -347,5 +347,19 @@ html:has(.idea-dialog[open]){overflow:hidden;scrollbar-gutter:stable}
 @media(max-width:600px){.visual-ideas-grid{gap:12px;padding-top:10px}.visual-idea-card{border-radius:15px}.idea-key-visual{aspect-ratio:4/3}.idea-key-visual img{padding:7px}.idea-card-body{padding:13px 12px 16px}.idea-card-grade{font-size:12px;margin-bottom:8px}.visual-idea-card .idea-card-title{font-size:18px;line-height:1.22;margin-bottom:9px}.idea-card-description{font-size:14px;line-height:1.45}.idea-dialog h2{font-size:24px}}
 @media(max-width:359px){.visual-ideas-grid{grid-template-columns:1fr;gap:17px}.idea-key-visual{aspect-ratio:8/5}.idea-card-body{padding:17px 18px 20px}.idea-card-grade{font-size:13px}.visual-idea-card .idea-card-title{font-size:23px}.idea-card-description{font-size:16px;line-height:1.5}}
 
-/* Schedule is temporarily hidden; keep the four remaining links balanced on phones. */
-@media(max-width:900px){.header nav{grid-template-columns:.85fr .85fr 1.15fr 1.45fr}}
+/* Keep all five navigation links visible and balanced on phones. */
+@media(max-width:900px){.header nav{grid-template-columns:.85fr .85fr 1.1fr 1.15fr 1.45fr}}
+
+.schedule-image-hint{font-size:15px;line-height:1.5;color:#62676b;margin:0}
+.schedule-overviews{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:start;padding-bottom:45px}
+.schedule-overview{margin:0;min-width:0}
+.schedule-overview h2{font-size:26px;line-height:1.2;letter-spacing:-.025em;color:#1d5fbf;margin:0 0 17px}
+.schedule-image-link{display:block;border:1px solid #dce7e4;border-radius:12px;overflow:hidden;background:#fff}
+.schedule-image-link img{display:block;width:100%;height:auto}
+.schedule-text{margin-top:12px}
+.schedule-text summary{font-size:15px;font-weight:600;line-height:1.5;color:#1d5fbf;min-height:48px;padding:12px 0;cursor:pointer}
+.schedule-text dl{margin:0;border-top:1px solid #e2ebe7}
+.schedule-text dl>div{display:grid;grid-template-columns:115px 1fr;gap:15px;padding:13px 0;border-bottom:1px solid #e2ebe7;font-size:15px;line-height:1.5}
+.schedule-text dt{font-weight:650}.schedule-text dd{margin:0}
+@media(max-width:900px){.schedule-overviews{grid-template-columns:1fr;gap:28px;padding-bottom:30px}.schedule-overview h2{font-size:24px;margin-bottom:14px}.schedule-text dl>div{font-size:16px;grid-template-columns:110px 1fr;gap:12px}.schedule-image-hint{font-size:14px}}
+@media(max-width:350px){.schedule-text dl>div{grid-template-columns:98px 1fr;font-size:15px;gap:10px}}

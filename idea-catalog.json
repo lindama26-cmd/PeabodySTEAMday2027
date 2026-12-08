@@ -1,0 +1,628 @@
+[
+  {
+    "title": "Secret codes & cryptography",
+    "grade": "Grade not specified",
+    "categories": [
+      "technology",
+      "math"
+    ],
+    "url": "https://docs.google.com/presentation/d/1jMRlEgAWKgKSBppt7vX3uPRxGH7GEoRpfWjyG3aOfe4/edit",
+    "blurb": "Design, encode, and decode messages using symbols, grids, and patterns.",
+    "gather": "Paper, pencils, and the cipher examples in the slide deck.",
+    "tryit": "Try Pigpen, transposition, substitution, and shape ciphers. Exchange coded messages and compare the systems.",
+    "question": "What pattern or clue helps you decode a secret message?",
+    "kind": "Project plan",
+    "key": "cryptography",
+    "image": "assets/ideas/cryptography.webp",
+    "image_origin": "Picture embedded in the original project file",
+    "image_source": "https://docs.google.com/presentation/d/1jMRlEgAWKgKSBppt7vX3uPRxGH7GEoRpfWjyG3aOfe4/edit"
+  },
+  {
+    "title": "Lava lamps",
+    "grade": "Grades 1–2",
+    "categories": [
+      "science"
+    ],
+    "url": "https://docs.google.com/document/d/1CqqZD93u_JdTycGMpTbGmlwtNiqkTZ_h7TMBmXPCxJU/edit",
+    "blurb": "Watch colorful blobs rise and fall in a homemade lava lamp.",
+    "gather": "Oil, water, food coloring, a clear container, and adult-dispensed effervescent tablets.",
+    "tryit": "Follow the project plan to compare liquid layers and observe how gas bubbles move colored water through oil.",
+    "question": "What changes when bubbles reach the surface?",
+    "kind": "Project plan",
+    "key": "lava-lamp",
+    "image": "assets/ideas/lava-lamp.webp",
+    "image_origin": "Picture embedded in the original project file",
+    "image_source": "https://docs.google.com/document/d/1CqqZD93u_JdTycGMpTbGmlwtNiqkTZ_h7TMBmXPCxJU/edit"
+  },
+  {
+    "title": "Spaghetti & marshmallow towers",
+    "grade": "Grades 1–2",
+    "categories": [
+      "engineering"
+    ],
+    "url": "https://docs.google.com/document/d/1e22OtI7SiwXXKq2PiBd11PiJRgmzgo5wooqI7mtKrBc/edit",
+    "blurb": "Work as a team to build a freestanding tower that supports a marshmallow.",
+    "gather": "Spaghetti, masking tape, string, and one marshmallow per team.",
+    "tryit": "Start with the same supplies for each team. Build, test, and improve a tower that can stand on its own.",
+    "question": "Which change made your tower more stable?",
+    "kind": "Project plan",
+    "key": "spaghetti-tower",
+    "image": "assets/ideas/spaghetti-tower.webp",
+    "image_origin": "Picture embedded in the original project file",
+    "image_source": "https://docs.google.com/document/d/1e22OtI7SiwXXKq2PiBd11PiJRgmzgo5wooqI7mtKrBc/edit"
+  },
+  {
+    "title": "Ice cream making",
+    "grade": "Grades 1–3",
+    "categories": [
+      "science"
+    ],
+    "url": "https://docs.google.com/document/d/1ZmtWtXjqig487AYCEdo-NzotfwhXvPiIb8gvAshZ8_w/edit",
+    "blurb": "Shake up an exploration of freezing with ice cream in a bag.",
+    "gather": "Sealable bags, ice, salt, half-and-half, sugar, vanilla, measuring tools, and towels.",
+    "tryit": "Follow the recipe in pairs, taking turns shaking the nested bags. Review food allergies and classroom food rules before planning.",
+    "question": "Why does the recipe add salt to the ice?",
+    "kind": "Project plan",
+    "key": "ice-cream",
+    "image": "assets/ideas/ice-cream.webp",
+    "image_origin": "Picture embedded in the original project file",
+    "image_source": "https://docs.google.com/document/d/1ZmtWtXjqig487AYCEdo-NzotfwhXvPiIb8gvAshZ8_w/edit"
+  },
+  {
+    "title": "Forces in action",
+    "grade": "Grade 1",
+    "categories": [
+      "science"
+    ],
+    "url": "https://drive.google.com/file/d/1lMN-0AX6sGD95PmZP87GDCcF-zfA-glk/view",
+    "blurb": "Explore pushes, pulls, gravity, and air through demonstrations and paper helicopters.",
+    "gather": "Tennis balls, coffee filters, paper-helicopter supplies, and adult-led demonstration equipment.",
+    "tryit": "Compare how balls and coffee filters fall, discuss forces, and make a paper helicopter. Adults lead equipment demonstrations.",
+    "question": "How do shape and air change the way an object falls?",
+    "kind": "Project plan",
+    "key": "forces",
+    "image": "assets/ideas/forces.svg",
+    "image_origin": "Original illustration; no activity picture available in source"
+  },
+  {
+    "title": "LEGO bridge challenge",
+    "grade": "Grades 2–3",
+    "categories": [
+      "engineering"
+    ],
+    "url": "https://docs.google.com/document/d/1FbSrR9IUaVpaKxlTKJiG8NABY7JJVPlxUuK-ge3wujI/edit",
+    "blurb": "Build a bridge, test its strength, and redesign it for a longer span.",
+    "gather": "LEGO bricks and plates, construction paper, and test weights.",
+    "tryit": "Build across the width of the paper, then its length. Test and reinforce the bridge, sharing design decisions with teammates.",
+    "question": "What makes a longer bridge harder to support?",
+    "kind": "Project plan",
+    "key": "lego-bridge",
+    "image": "assets/ideas/lego-bridge.webp",
+    "image_origin": "Picture embedded in the original project file",
+    "image_source": "https://docs.google.com/document/d/1FbSrR9IUaVpaKxlTKJiG8NABY7JJVPlxUuK-ge3wujI/edit"
+  },
+  {
+    "title": "Make a model brain",
+    "grade": "Grades 3–5",
+    "categories": [
+      "science"
+    ],
+    "url": "https://docs.google.com/document/d/1VY1FondVqavN5rjtkwwjq5DASFdVuwDjVDiZXbKK8zU/edit",
+    "blurb": "Create a tactile model while exploring the brain and its different functions.",
+    "gather": "Instant potato flakes, clean sand, sealable bags, measuring cups, and brain diagrams.",
+    "tryit": "Use the project plan to measure and mix the model, then explore the diagrams and observation games. Adults handle hot water.",
+    "question": "What do you notice when you compare the model with a brain diagram?",
+    "kind": "Project plan",
+    "key": "brain",
+    "image": "assets/ideas/brain.webp",
+    "image_origin": "Picture embedded in the original project file",
+    "image_source": "https://docs.google.com/document/d/1VY1FondVqavN5rjtkwwjq5DASFdVuwDjVDiZXbKK8zU/edit"
+  },
+  {
+    "title": "Clay volcano",
+    "grade": "Grade 3",
+    "categories": [
+      "science",
+      "art"
+    ],
+    "url": "https://docs.google.com/document/d/1OZ2H4qHMVVZ1B19YLqe_x8e8oF3u6yJTJfvwYYVhWrE/edit",
+    "blurb": "Sculpt a volcano and observe a bubbling reaction inside it.",
+    "gather": "Air-dry clay, cups, plates, baking soda, vinegar, dish soap, and food coloring.",
+    "tryit": "Model a volcano around a cup. Use the project plan to observe and discuss its bubbling reaction; keep ingredients out of mouths.",
+    "question": "How does your prediction compare with what happens?",
+    "kind": "Project plan",
+    "key": "clay-volcano",
+    "image": "assets/ideas/clay-volcano.webp",
+    "image_origin": "Picture embedded in the original project file",
+    "image_source": "https://docs.google.com/document/d/1OZ2H4qHMVVZ1B19YLqe_x8e8oF3u6yJTJfvwYYVhWrE/edit"
+  },
+  {
+    "title": "Elephant toothpaste",
+    "grade": "Grade 3",
+    "categories": [
+      "science"
+    ],
+    "url": "https://docs.google.com/document/d/1VcdrpQysycjc0IRy014q77cItix46dD64h4pxWq4m7Q/edit",
+    "blurb": "Observe an adult-led demonstration of a foamy chemical reaction.",
+    "gather": "The full project plan, yeast, water, dish soap, a bottle, and adult-handled peroxide.",
+    "tryit": "Adults prepare and run the demonstration. Students observe and record the changes; avoid contact with peroxide and foam.",
+    "question": "What do you notice when the reaction begins?",
+    "kind": "Project plan",
+    "key": "elephant-toothpaste",
+    "image": "assets/ideas/elephant-toothpaste.webp",
+    "image_origin": "Picture embedded in the original project file",
+    "image_source": "https://docs.google.com/document/d/1VcdrpQysycjc0IRy014q77cItix46dD64h4pxWq4m7Q/edit"
+  },
+  {
+    "title": "Egg drop design challenge",
+    "grade": "Grades 4–5",
+    "categories": [
+      "engineering",
+      "math"
+    ],
+    "url": "https://docs.google.com/document/d/12IC3iVpO5sK37OtO18BOEmH25gmZ52OlMnwREeHjMcg/edit",
+    "blurb": "Engineer an egg-protecting structure and track a pretend materials budget.",
+    "gather": "Craft sticks, cotton balls, pipe cleaners, plates, cups, bubble wrap, tape, and an egg.",
+    "tryit": "Sketch and build a protective design, then calculate the pretend cost of materials. Use current event directions for any adult-run drop; the archive contains older dates.",
+    "question": "Which material helped most, and how would you redesign the structure?",
+    "kind": "Project plan",
+    "key": "egg-drop",
+    "image": "assets/ideas/egg-drop.webp",
+    "image_origin": "Picture embedded in the original project file",
+    "image_source": "https://docs.google.com/document/d/12IC3iVpO5sK37OtO18BOEmH25gmZ52OlMnwREeHjMcg/edit"
+  },
+  {
+    "title": "Apple volcano",
+    "grade": "Grades K–1",
+    "categories": [
+      "science"
+    ],
+    "url": "https://docs.google.com/document/d/1OrXEphBG4fZOjhCg1A4dZL8GodHlaHxmB-oRXm5guHs/edit",
+    "blurb": "Make predictions about a bubbling reaction inside an apple.",
+    "gather": "An adult-prepared apple, baking soda, vinegar, dish soap, food coloring, and a plate.",
+    "tryit": "Adults prepare the apples. Follow the project plan to compare predictions with the reaction, then discuss observations. Do not eat the ingredients.",
+    "question": "What evidence tells you something changed?",
+    "kind": "Project plan",
+    "key": "apple-volcano",
+    "image": "assets/ideas/apple-volcano.webp",
+    "image_origin": "Picture embedded in the original project file",
+    "image_source": "https://docs.google.com/document/d/1OrXEphBG4fZOjhCg1A4dZL8GodHlaHxmB-oRXm5guHs/edit"
+  },
+  {
+    "title": "Make your own slime",
+    "grade": "Grades K–1",
+    "categories": [
+      "science"
+    ],
+    "url": "https://docs.google.com/document/d/10wkn-adhpFbfxKdF7xB5R5hPVfLhtLMU2985ktTz6as/edit",
+    "blurb": "Explore how mixing ingredients changes a material’s texture and behavior.",
+    "gather": "Glue, baking soda, food coloring, contact lens solution, mixing sticks, bowls, and containers.",
+    "tryit": "Use the project plan with adult supervision to make and compare slime. Keep materials away from mouths and eyes.",
+    "question": "How does slime behave when you pull quickly or stretch slowly?",
+    "kind": "Project plan",
+    "key": "slime",
+    "image": "assets/ideas/slime.webp",
+    "image_origin": "Picture embedded in the original project file",
+    "image_source": "https://docs.google.com/document/d/10wkn-adhpFbfxKdF7xB5R5hPVfLhtLMU2985ktTz6as/edit"
+  },
+  {
+    "title": "Marshmallow launcher",
+    "grade": "Grades K–1",
+    "categories": [
+      "engineering",
+      "science"
+    ],
+    "url": "https://docs.google.com/document/d/17Wqk6SZbXASm_NxJRC3HRYeUOtZfSjm_enQQaMWOnCQ/edit",
+    "blurb": "Build a cup-and-balloon launcher and test it against a target.",
+    "gather": "Adult-prepared paper cups and balloons, tape, decorating supplies, targets, and soft projectiles.",
+    "tryit": "Build and decorate the launcher. Compare gentle pulls in a designated launch area; aim only at targets and do not eat play materials.",
+    "question": "How does pulling the balloon farther change the launch?",
+    "kind": "Project plan",
+    "key": "marshmallow-launcher",
+    "image": "assets/ideas/marshmallow-launcher.webp",
+    "image_origin": "Picture embedded in the original project file",
+    "image_source": "https://docs.google.com/document/d/17Wqk6SZbXASm_NxJRC3HRYeUOtZfSjm_enQQaMWOnCQ/edit"
+  },
+  {
+    "title": "Craft-stick catapult",
+    "grade": "Grades K–1",
+    "categories": [
+      "engineering",
+      "science"
+    ],
+    "url": "https://docs.google.com/document/d/1efQmHLNs8STkeKsJQlXS1LiKGiLoAVSuKsnmkhlmasY/edit",
+    "blurb": "Turn craft sticks and rubber bands into a soft-projectile launcher.",
+    "gather": "Craft sticks, rubber bands, glue, a bottle cap, and cotton balls.",
+    "tryit": "Build the design in the project plan, then compare launches with small adjustments. Use only soft, light projectiles in a clear area.",
+    "question": "How can one change in the design alter where a cotton ball lands?",
+    "kind": "Project plan",
+    "key": "catapult",
+    "image": "assets/ideas/catapult.webp",
+    "image_origin": "Picture embedded in the original project file",
+    "image_source": "https://docs.google.com/document/d/1efQmHLNs8STkeKsJQlXS1LiKGiLoAVSuKsnmkhlmasY/edit"
+  },
+  {
+    "title": "Hot Wheels friction lab",
+    "grade": "Grades K–2",
+    "categories": [
+      "science",
+      "math"
+    ],
+    "url": "https://docs.google.com/document/d/1a9kmWIfKLJWH0r00F0BBpj5TyovQt-_3deuuOMsiPjk/edit",
+    "blurb": "Roll the same toy car over different surfaces and compare distances.",
+    "gather": "Toy cars, tracks or ramps, felt, sandpaper, a smooth surface, measuring tape, and recording sheets.",
+    "tryit": "Release the same car without pushing it. Repeat trials on each surface and record how far it rolls.",
+    "question": "Which surface lets the car travel farthest?",
+    "kind": "Project plan",
+    "key": "hot-wheels",
+    "image": "assets/ideas/hot-wheels.webp",
+    "image_origin": "Picture embedded in the original project file",
+    "image_source": "https://docs.google.com/document/d/1a9kmWIfKLJWH0r00F0BBpj5TyovQt-_3deuuOMsiPjk/edit"
+  },
+  {
+    "title": "Rainbow & dancing colors",
+    "grade": "Kindergarten",
+    "categories": [
+      "science",
+      "art"
+    ],
+    "url": "https://docs.google.com/document/d/1b-vMvNI6Eu75F0KmAkog9yNAWM4WFaVXCmgJ71IE00g/edit",
+    "blurb": "Grow a paper-towel rainbow and explore swirling colors in milk.",
+    "gather": "Paper towels, washable markers, water, cups, milk, food coloring, dish soap, and cotton swabs.",
+    "tryit": "Follow the paired activities: watch marker colors travel with water, then observe a soap-and-color demonstration. Review milk allergies before planning.",
+    "question": "How do the colors move differently in the two activities?",
+    "kind": "Project plan",
+    "key": "rainbow",
+    "image": "assets/ideas/rainbow.webp",
+    "image_origin": "Picture embedded in the original project file",
+    "image_source": "https://docs.google.com/document/d/1b-vMvNI6Eu75F0KmAkog9yNAWM4WFaVXCmgJ71IE00g/edit"
+  },
+  {
+    "title": "Homemade water filter",
+    "grade": "Grades K–2",
+    "categories": [
+      "engineering",
+      "science"
+    ],
+    "url": "https://www.youtube.com/watch?v=H1ae2dIVsIw",
+    "blurb": "Explore how a homemade filter changes the appearance of water.",
+    "kind": "Resource suggestion",
+    "key": "water-filter",
+    "image": "assets/ideas/water-filter.svg",
+    "image_origin": "Original illustration; no activity picture available in source"
+  },
+  {
+    "title": "Magnetic painting",
+    "grade": "Grades K–2",
+    "categories": [
+      "art",
+      "science"
+    ],
+    "url": "https://littlebinsforlittlehands.com/magnet-painting/",
+    "blurb": "Use magnets to move painted objects and create colorful artwork.",
+    "kind": "Resource suggestion",
+    "key": "magnetic-painting",
+    "image": "assets/ideas/magnetic-painting.svg",
+    "image_origin": "Original illustration; no activity picture available in source"
+  },
+  {
+    "title": "Hot Wheels long jump",
+    "grade": "Grades K–2",
+    "categories": [
+      "science",
+      "engineering"
+    ],
+    "url": "https://docs.google.com/document/d/1WrQza4FvFdNIVSMfboxdvXDhZorkE7vmH0Sz6UJWAks/edit",
+    "blurb": "Investigate ramps and toy-car travel with a track challenge.",
+    "kind": "Resource suggestion",
+    "key": "car-jump",
+    "image": "assets/ideas/car-jump.svg",
+    "image_origin": "Original illustration; no activity picture available in source"
+  },
+  {
+    "title": "Wigglebot drawing robot",
+    "grade": "Grades 1–3",
+    "categories": [
+      "technology",
+      "engineering",
+      "art"
+    ],
+    "url": "https://researchparent.com/homemade-wigglebot/",
+    "blurb": "Build a simple moving robot that draws as it wiggles.",
+    "kind": "Resource suggestion",
+    "key": "wigglebot",
+    "image": "assets/ideas/wigglebot.svg",
+    "image_origin": "Original illustration; no activity picture available in source"
+  },
+  {
+    "title": "Build a Ferris wheel",
+    "grade": "Grade 3",
+    "categories": [
+      "engineering"
+    ],
+    "url": "https://docs.google.com/document/d/1WrQza4FvFdNIVSMfboxdvXDhZorkE7vmH0Sz6UJWAks/edit",
+    "blurb": "Explore wheel structures through a small-scale building challenge.",
+    "kind": "Resource suggestion",
+    "key": "ferris-wheel",
+    "image": "assets/ideas/ferris-wheel.svg",
+    "image_origin": "Original illustration; no activity picture available in source"
+  },
+  {
+    "title": "Animal dissection exploration",
+    "grade": "Grades 4–5",
+    "categories": [
+      "science"
+    ],
+    "url": "https://docs.google.com/document/d/1WrQza4FvFdNIVSMfboxdvXDhZorkE7vmH0Sz6UJWAks/edit",
+    "blurb": "Explore animal structures through an adult-led specimen study.",
+    "kind": "Resource suggestion",
+    "key": "dissection",
+    "image": "assets/ideas/dissection.svg",
+    "image_origin": "Original illustration; no activity picture available in source"
+  },
+  {
+    "title": "Wire & bubble surfaces",
+    "grade": "Grades 4–5",
+    "categories": [
+      "math",
+      "science"
+    ],
+    "url": "https://www.youtube.com/watch?v=4n3NKlvZ8Qc",
+    "blurb": "Explore mathematical surfaces with wire shapes and soap bubbles.",
+    "kind": "Resource suggestion",
+    "key": "bubble-surfaces",
+    "image": "assets/ideas/bubble-surfaces.svg",
+    "image_origin": "Original illustration; no activity picture available in source"
+  },
+  {
+    "title": "Paper airplane investigations",
+    "grade": "Grade not specified",
+    "categories": [
+      "engineering",
+      "science"
+    ],
+    "url": "https://www.youtube.com/watch?v=xY6NTuNc354",
+    "blurb": "Compare paper airplane designs and observe their flight paths.",
+    "kind": "Resource suggestion",
+    "key": "paper-airplane",
+    "image": "assets/ideas/paper-airplane.svg",
+    "image_origin": "Original illustration; no activity picture available in source"
+  },
+  {
+    "title": "Paper rockets",
+    "grade": "Grade not specified",
+    "categories": [
+      "engineering",
+      "science"
+    ],
+    "url": "https://www.youtube.com/watch?v=0hThMoHB88w",
+    "blurb": "Try a paper-rocket building activity from the suggested video.",
+    "kind": "Resource suggestion",
+    "key": "paper-rocket",
+    "image": "assets/ideas/paper-rocket.svg",
+    "image_origin": "Original illustration; no activity picture available in source"
+  },
+  {
+    "title": "Secret message kits",
+    "grade": "Grade not specified",
+    "categories": [
+      "technology",
+      "math",
+      "science"
+    ],
+    "url": "https://www.youtube.com/watch?v=yItH9wyF8YA",
+    "blurb": "Explore cipher wheels and invisible ink for secret messages.",
+    "kind": "Resource suggestion",
+    "key": "secret-messages",
+    "image": "assets/ideas/secret-messages.svg",
+    "image_origin": "Original illustration; no activity picture available in source"
+  },
+  {
+    "key": "paper-bridge",
+    "title": "Paper bridge challenge",
+    "grade": "Grade not specified",
+    "categories": [
+      "engineering"
+    ],
+    "blurb": "How much can paper hold?",
+    "kind": "Planning idea",
+    "image": "assets/engineering.webp",
+    "image_origin": "Existing STEAM Day photo",
+    "details": [
+      {
+        "title": "Gather",
+        "text": "Paper, tape, two supports, small identical weights."
+      },
+      {
+        "title": "Try it",
+        "text": "Build a paper bridge between two supports. Add weights one at a time, then change the folds or supports and try again."
+      },
+      {
+        "title": "Ask a curious question",
+        "text": "What changed when you folded the paper differently?"
+      }
+    ]
+  },
+  {
+    "key": "balloon-racer",
+    "title": "Balloon-powered racer",
+    "grade": "Grade not specified",
+    "categories": [
+      "science"
+    ],
+    "blurb": "Put a little air in motion.",
+    "kind": "Planning idea",
+    "image": "assets/community.webp",
+    "image_origin": "Existing STEAM Day photo",
+    "details": [
+      {
+        "title": "Gather",
+        "text": "Balloons, straws, tape, lightweight recycled materials."
+      },
+      {
+        "title": "Try it",
+        "text": "Design a lightweight vehicle that moves when air escapes from a balloon. Try different designs and compare the distance traveled."
+      },
+      {
+        "title": "Ask a curious question",
+        "text": "Which design went farther, and what would you change?"
+      }
+    ]
+  },
+  {
+    "key": "spin-art",
+    "title": "Spin, splash & pattern",
+    "grade": "Grade not specified",
+    "categories": [
+      "art"
+    ],
+    "blurb": "Where art meets experimentation.",
+    "kind": "Planning idea",
+    "image": "assets/art.webp",
+    "image_origin": "Existing STEAM Day photo",
+    "details": [
+      {
+        "title": "Gather",
+        "text": "Paper, washable paint, brushes, simple spinning surface."
+      },
+      {
+        "title": "Try it",
+        "text": "Make patterns with color and movement. Compare marks made at different speeds and layer new colors over your first design."
+      },
+      {
+        "title": "Ask a curious question",
+        "text": "How did movement change the pattern?"
+      }
+    ]
+  },
+  {
+    "key": "pattern-city",
+    "title": "Build a pattern city",
+    "grade": "Grade not specified",
+    "categories": [
+      "math"
+    ],
+    "blurb": "A whole neighborhood of patterns.",
+    "kind": "Planning idea",
+    "image": "assets/engineering.webp",
+    "image_origin": "Existing STEAM Day photo",
+    "details": [
+      {
+        "title": "Gather",
+        "text": "Blocks or paper shapes, grid paper, markers."
+      },
+      {
+        "title": "Try it",
+        "text": "Build a small city using repeating patterns. Count shapes, compare heights, and create a key that explains your design."
+      },
+      {
+        "title": "Ask a curious question",
+        "text": "Can someone else predict the next part of your pattern?"
+      }
+    ]
+  },
+  {
+    "key": "human-robot",
+    "title": "Code a human robot",
+    "grade": "Grade not specified",
+    "categories": [
+      "technology"
+    ],
+    "blurb": "An unplugged coding adventure.",
+    "kind": "Planning idea",
+    "image": "assets/community.webp",
+    "image_origin": "Existing STEAM Day photo",
+    "details": [
+      {
+        "title": "Gather",
+        "text": "Floor grid or paper map, direction cards."
+      },
+      {
+        "title": "Try it",
+        "text": "Work in pairs. One person writes step-by-step directions; the other follows them to reach a goal. Find and fix instructions that don’t work as expected."
+      },
+      {
+        "title": "Ask a curious question",
+        "text": "Which instruction needed to be more precise?"
+      }
+    ]
+  },
+  {
+    "key": "marble-run",
+    "title": "Recycled-material marble run",
+    "grade": "Grade not specified",
+    "categories": [
+      "engineering"
+    ],
+    "blurb": "One marble. Many possible paths.",
+    "kind": "Planning idea",
+    "image": "assets/engineering.webp",
+    "image_origin": "Existing STEAM Day photo",
+    "details": [
+      {
+        "title": "Gather",
+        "text": "Cardboard tubes, tape, cardboard base, marbles."
+      },
+      {
+        "title": "Try it",
+        "text": "Build a path that carries a marble from start to finish. Add turns, adjust slopes, and test one change at a time."
+      },
+      {
+        "title": "Ask a curious question",
+        "text": "What helped the marble keep moving?"
+      }
+    ]
+  },
+  {
+    "key": "helicopter",
+    "title": "Paper helicopter lab",
+    "grade": "Grade not specified",
+    "categories": [
+      "science"
+    ],
+    "blurb": "Make a prediction. Take it for a spin.",
+    "kind": "Planning idea",
+    "image": "assets/art.webp",
+    "image_origin": "Existing STEAM Day photo",
+    "details": [
+      {
+        "title": "Gather",
+        "text": "Paper, scissors, paper clips, ruler."
+      },
+      {
+        "title": "Try it",
+        "text": "Make paper helicopters with different wing lengths. Release each from the same safe height and compare how they fall."
+      },
+      {
+        "title": "Ask a curious question",
+        "text": "What happens when you change the wing length?"
+      }
+    ]
+  },
+  {
+    "key": "shadow-art",
+    "title": "Light & shadow studio",
+    "grade": "Grade not specified",
+    "categories": [
+      "art"
+    ],
+    "blurb": "Turn a shadow into a story.",
+    "kind": "Planning idea",
+    "image": "assets/community.webp",
+    "image_origin": "Existing STEAM Day photo",
+    "details": [
+      {
+        "title": "Gather",
+        "text": "Flashlights, paper, translucent materials, small objects."
+      },
+      {
+        "title": "Try it",
+        "text": "Explore shadows on a wall or paper surface. Move the light and objects, trace shapes, then combine them into an artwork."
+      },
+      {
+        "title": "Ask a curious question",
+        "text": "How can you make the same object cast a different shadow?"
+      }
+    ]
+  }
+]

@@ -141,10 +141,11 @@ if (slideFrame) {
 }
 
 // Native dialogs handle focus containment, background interaction, and Escape.
-for (const trigger of document.querySelectorAll('[data-role-dialog]')) {
-  const dialog = document.getElementById(trigger.dataset.roleDialog);
+for (const trigger of document.querySelectorAll('[data-role-dialog], [data-idea-dialog]')) {
+  const dialog = document.getElementById(trigger.dataset.roleDialog || trigger.dataset.ideaDialog);
   if (!(dialog instanceof HTMLDialogElement)) continue;
-  trigger.addEventListener('click', () => {
+  trigger.addEventListener('click', event => {
+    event.preventDefault();
     if (!dialog.open) dialog.showModal();
   });
   dialog.addEventListener('close', () => trigger.focus({ preventScroll: true }));

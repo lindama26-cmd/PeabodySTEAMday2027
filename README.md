@@ -65,3 +65,11 @@ The Volunteer page has Leads, Assistants, and Chaperones buttons above the intro
 ## Shared activity archive
 
 The Activity ideas page includes 16 summarized project plans and 10 additional suggestions from the shared Project Archive & Suggestions folder, alongside the original 8 ideas (34 total). Cards retain source grade ranges and direct plan/resource links. Some activities appear under more than one STEAM category; `data-category` supports a space-separated list and the category buttons count each matching card once. The archive summaries omit historical scheduling instructions. One deleted shortcut, “Grade K-2: Bouncy Balls,” could not be read and is not included. The resource list’s duplicate ice-cream and LEGO bridge suggestions are covered by their dedicated project cards.
+
+## Visual activity cards
+
+All 34 ideas use whole-card links with one visual, a title, a short description, and a grade label. Tapping anywhere on a card opens its instructions and source link in a native detail dialog; keyboard activation, Escape, outside dismissal, and focus return are supported. The mobile layout uses two columns on most phones and one on screens narrower than 360px.
+
+Pictures are extracted from the original shared files wherever those files contain a picture: 15 of the 16 project plans. Forces and the 10 suggestions in the image-free resource list use lightweight SVG illustrations. The 8 existing planning ideas retain their original STEAM Day photos. Unknown grades are labeled “Grade not specified.” Source images are resized and converted to WebP, retaining their original artwork. The shared files themselves are not copied into the repository.
+
+Edit `idea-catalog.json`, then run `python3 scripts/build-idea-cards.py` to rebuild the static card grid and dialogs in `activity-ideas.html`. Images are stored in `assets/ideas/`; each record includes image provenance. The build uses only the Python standard library and escapes text and link values when generating HTML.

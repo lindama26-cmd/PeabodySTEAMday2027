@@ -317,3 +317,32 @@ html:has(.role-dialog[open]){overflow:hidden;scrollbar-gutter:stable}
 .archive-science{border-top-color:#008549}.archive-engineering{border-top-color:#f7cf1c}.archive-art{border-top-color:#db2d56}.archive-math{border-top-color:#5bc6ce}
 .archive-grid{margin-bottom:35px}
 @media(max-width:900px){.ideas-group-title{font-size:25px;margin:25px 0 18px}.archive-card .idea-copy{padding:21px}.archive-card .idea-copy h2{font-size:25px}.archive-folder-link{font-size:14px}.archive-meta{font-size:14px!important}.archive-source{font-size:14px}}
+
+/* Entire activity cards open a focused detail view; one key visual per card. */
+.visual-ideas-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding:14px 0 40px}
+.visual-idea-card{padding:0;border:1px solid #dce7e4;border-radius:20px;background:#fff;overflow:hidden;min-width:0;transition:box-shadow .2s,border-color .2s}
+.visual-idea-card:hover{box-shadow:0 8px 24px #1d5fbf15;border-color:#6a9ad4}
+.idea-card-link{display:flex;flex-direction:column;height:100%;text-decoration:none;color:#444;outline-offset:-4px!important}
+.idea-key-visual{aspect-ratio:8/5;background:#f7fafb;border-bottom:1px solid #edf1ef;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.idea-key-visual img{display:block;width:100%;height:100%;min-height:0;object-fit:contain;padding:12px}
+.idea-key-visual img[src$=".svg"]{padding:0;object-fit:cover}
+.idea-key-visual.idea-existing-photo img{object-fit:cover;padding:0}
+.idea-lowres img{width:auto;height:auto;max-width:100%;max-height:100%}
+.idea-card-body{padding:20px 21px 23px;flex:1}
+.idea-card-grade{font-size:13px;font-weight:650;line-height:1.4;color:#008549;margin:0 0 10px}
+.visual-idea-card .idea-card-title{font-size:25px;line-height:1.18;letter-spacing:-.025em;color:#1d5fbf;margin:0 0 10px;overflow-wrap:break-word}
+.idea-card-description{font-size:16px;line-height:1.5;color:#62676b;margin:0}
+.idea-dialog{box-sizing:border-box;width:min(600px,calc(100vw - 28px));max-width:none;max-height:calc(100dvh - 28px - env(safe-area-inset-top) - env(safe-area-inset-bottom));margin:auto;padding:23px 26px 27px;border:0;border-radius:22px;background:#fff;color:#444;box-shadow:0 20px 80px #14384f40;overflow:auto;overscroll-behavior:contain}
+.idea-dialog::backdrop{background:#173c5b70;backdrop-filter:blur(3px)}
+.idea-dialog-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:17px}
+.idea-dialog-heading form{margin:0;flex:none}
+.idea-dialog h2{font-size:29px;line-height:1.15;letter-spacing:-.03em;color:#1d5fbf;margin:0}
+.idea-dialog-grade{font-size:13px;font-weight:650;line-height:1.4;color:#008549;margin:0 0 8px}
+.idea-dialog-content p{font-size:16px;line-height:1.55;margin:0 0 19px}
+.idea-dialog-content h3{font-size:18px;line-height:1.25;letter-spacing:-.015em;margin:22px 0 9px}
+.idea-project-link{min-height:50px;width:100%;font-size:14px;margin:4px 0 14px}
+.idea-dialog-content .idea-picture-credit{font-size:12px;line-height:1.4;color:#62676b;margin:0}
+html:has(.idea-dialog[open]){overflow:hidden;scrollbar-gutter:stable}
+@media(max-width:900px){.visual-ideas-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.idea-card-body{padding:16px}.visual-idea-card .idea-card-title{font-size:22px}.idea-card-description{font-size:15px}.idea-dialog{padding:19px 20px 23px;border-radius:18px}.idea-dialog h2{font-size:25px}}
+@media(max-width:600px){.visual-ideas-grid{gap:12px;padding-top:10px}.visual-idea-card{border-radius:15px}.idea-key-visual{aspect-ratio:4/3}.idea-key-visual img{padding:7px}.idea-card-body{padding:13px 12px 16px}.idea-card-grade{font-size:12px;margin-bottom:8px}.visual-idea-card .idea-card-title{font-size:18px;line-height:1.22;margin-bottom:9px}.idea-card-description{font-size:14px;line-height:1.45}.idea-dialog h2{font-size:24px}}
+@media(max-width:359px){.visual-ideas-grid{grid-template-columns:1fr;gap:17px}.idea-key-visual{aspect-ratio:8/5}.idea-card-body{padding:17px 18px 20px}.idea-card-grade{font-size:13px}.visual-idea-card .idea-card-title{font-size:23px}.idea-card-description{font-size:16px;line-height:1.5}}

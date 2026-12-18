@@ -77,3 +77,9 @@ Edit `idea-catalog.json`, then run `python3 scripts/build-idea-cards.py` to rebu
 The Volunteer page has been simplified to the event introduction, sign-up link, and three role-description buttons. Its earlier filter controls and opportunity counts are no longer displayed.
 
 Schedule has been restored to all five navigation bars. The supplied overview screenshots are stored unchanged as `assets/schedule-k-2.png` and `assets/schedule-3-5.png`; visible text equivalents follow the screenshots exactly, including session labels.
+
+## Peabody Math Festival activity list
+
+`peabody-activities.html` displays the 12 JRMF activities supplied in the organizer's list. Every tile uses the original JRMF puzzle preview, a short description, and a direct link to the matching activity page. Five activities retain the supplied K–2-option flag: Changing Colors, Block Battle, Honey Bears, Cover Up, and Happy Tiles. The K–2 filter uses only those explicit flags. “Poly Puzzles” follows the official activity title.
+
+The “See Peabody activity list” links on Home, About, and Activity ideas open this local page rather than Google Sheets. Tile destinations open JRMF directly in a new tab, with no intermediate modal. Preview provenance and activity data are stored in `jrmf-activities.json`, and optimized previews are in `assets/jrmf/`. Images and puzzles are credited to the Julia Robinson Mathematics Festival.

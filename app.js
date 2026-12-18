@@ -167,3 +167,22 @@ for (const trigger of document.querySelectorAll('[data-role-dialog], [data-idea-
     if (event.target === dialog && (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom)) dialog.close();
   });
 }
+
+const jrmfFilters = Array.from(document.querySelectorAll('[data-jrmf-filter]'));
+const jrmfTiles = Array.from(document.querySelectorAll('[data-jrmf-k2]'));
+for (const button of jrmfFilters) {
+  button.addEventListener('click', () => {
+    const onlyK2 = button.dataset.jrmfFilter === 'k2';
+    let visible = 0;
+    jrmfFilters.forEach(item => {
+      item.classList.toggle('selected', item === button);
+      item.setAttribute('aria-pressed', String(item === button));
+    });
+    jrmfTiles.forEach(tile => {
+      tile.hidden = onlyK2 && tile.dataset.jrmfK2 !== 'true';
+      if (!tile.hidden) visible++;
+    });
+    const status = document.getElementById('jrmf-count');
+    if (status) status.textContent = `${visible} ${visible === 1 ? 'activity' : 'activities'}`;
+  });
+}

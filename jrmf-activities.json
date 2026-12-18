@@ -1,0 +1,134 @@
+[
+  {
+    "key": "changing-colors",
+    "title": "Changing Colors",
+    "k2": true,
+    "url": "https://jrmf.org/puzzle/changing-colors/",
+    "description": "Arrange matching shapes with different color combinations.",
+    "image_source": "https://jrmf.org/wp-content/uploads/ChangingColorsIcon.png",
+    "image": "assets/jrmf/changing-colors.webp",
+    "image_width": 640,
+    "image_height": 337
+  },
+  {
+    "key": "domino-dissection",
+    "title": "Domino Dissection",
+    "k2": false,
+    "url": "https://jrmf.org/puzzle/domino-dissection/",
+    "description": "Fit every domino onto the board, using each piece once.",
+    "image_source": "https://jrmf.org/wp-content/uploads/IconV2-1.png",
+    "image": "assets/jrmf/domino-dissection.webp",
+    "image_width": 617,
+    "image_height": 480
+  },
+  {
+    "key": "block-battle",
+    "title": "Block Battle",
+    "k2": true,
+    "url": "https://jrmf.org/puzzle/block-battle/",
+    "description": "Find a way to fit all the blocks onto the grid.",
+    "image_source": "https://jrmf.org/wp-content/uploads/Block-Battle-Icon.png",
+    "image": "assets/jrmf/block-battle.webp",
+    "image_width": 640,
+    "image_height": 451
+  },
+  {
+    "key": "honey-bears",
+    "title": "Honey Bears",
+    "k2": true,
+    "url": "https://jrmf.org/puzzle/honey-bears/",
+    "description": "Work out where the bears belong around the honeypots.",
+    "image_source": "https://jrmf.org/wp-content/uploads/HoneyBearsIconV20.png",
+    "image": "assets/jrmf/honey-bears.webp",
+    "image_width": 640,
+    "image_height": 377
+  },
+  {
+    "key": "cover-up",
+    "title": "Cover Up",
+    "k2": true,
+    "url": "https://jrmf.org/puzzle/cover-up/",
+    "description": "Cover squares to match the star totals in each row and column.",
+    "image_source": "https://jrmf.org/wp-content/uploads/Cover-Up-Icon-V3.png",
+    "image": "assets/jrmf/cover-up.webp",
+    "image_width": 640,
+    "image_height": 397
+  },
+  {
+    "key": "rectangles",
+    "title": "Rectangles",
+    "k2": false,
+    "url": "https://jrmf.org/puzzle/rectangles/",
+    "description": "Divide the grid into rectangles that meet the number clues.",
+    "image_source": "https://jrmf.org/wp-content/uploads/Rectangles-Icon-V2.png",
+    "image": "assets/jrmf/rectangles.webp",
+    "image_width": 640,
+    "image_height": 434
+  },
+  {
+    "key": "dice-bingo",
+    "title": "Dice Bingo",
+    "k2": false,
+    "url": "https://jrmf.org/puzzle/dice-bingo/",
+    "description": "Use dice and numbers to build a winning bingo board.",
+    "image_source": "https://jrmf.org/wp-content/uploads/Dice-Bingo-Icon.png",
+    "image": "assets/jrmf/dice-bingo.webp",
+    "image_width": 640,
+    "image_height": 381
+  },
+  {
+    "key": "poly-puzzles",
+    "title": "Poly Puzzles",
+    "k2": false,
+    "url": "https://jrmf.org/puzzle/poly-puzzles/",
+    "description": "Combine flat shapes to build a three-dimensional solid.",
+    "image_source": "https://jrmf.org/wp-content/uploads/icon-5.png",
+    "image": "assets/jrmf/poly-puzzles.webp",
+    "image_width": 640,
+    "image_height": 408
+  },
+  {
+    "key": "happy-tiles",
+    "title": "Happy Tiles",
+    "k2": true,
+    "url": "https://jrmf.org/puzzle/happy-tiles/",
+    "description": "Place your tiles to hide all the unhappy faces.",
+    "image_source": "https://jrmf.org/wp-content/uploads/Happy-Tiles-Icon.png",
+    "image": "assets/jrmf/happy-tiles.webp",
+    "image_width": 640,
+    "image_height": 435
+  },
+  {
+    "key": "apple-picking",
+    "title": "Apple Picking",
+    "k2": false,
+    "url": "https://jrmf.org/puzzle/apple-picking/",
+    "description": "Plan your moves to take the last apple.",
+    "image_source": "https://jrmf.org/wp-content/uploads/2022/06/JRMF-IconsActApplePickingNoBdr.png",
+    "image": "assets/jrmf/apple-picking.webp",
+    "image_width": 640,
+    "image_height": 360
+  },
+  {
+    "key": "chicken-maze",
+    "title": "Chicken Mazes",
+    "k2": false,
+    "url": "https://jrmf.org/puzzle/chicken-maze/",
+    "description": "Find a route through the maze by making the right jumps.",
+    "image_source": "https://jrmf.org/wp-content/uploads/Chicken-Maze-Icon.png",
+    "image": "assets/jrmf/chicken-maze.webp",
+    "image_width": 640,
+    "image_height": 431
+  },
+  {
+    "key": "rainbow-city",
+    "title": "Rainbow City",
+    "k2": false,
+    "url": "https://jrmf.org/puzzle/rainbow-city/",
+    "description": "Color the houses so neighbors always have different colors.",
+    "image_source": "https://jrmf.org/wp-content/uploads/Rainbow-City-Icon.png",
+    "image": "assets/jrmf/rainbow-city.webp",
+    "image_width": 640,
+    "image_height": 350
+  }
+]

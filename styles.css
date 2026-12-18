@@ -363,3 +363,5 @@ html:has(.idea-dialog[open]){overflow:hidden;scrollbar-gutter:stable}
 .schedule-text dt{font-weight:650}.schedule-text dd{margin:0}
 @media(max-width:900px){.schedule-overviews{grid-template-columns:1fr;gap:28px;padding-bottom:30px}.schedule-overview h2{font-size:24px;margin-bottom:14px}.schedule-text dl>div{font-size:16px;grid-template-columns:110px 1fr;gap:12px}.schedule-image-hint{font-size:14px}}
 @media(max-width:350px){.schedule-text dl>div{grid-template-columns:98px 1fr;font-size:15px;gap:10px}}
+
+.festival-copy .festival-activities-link{color:#1d5fbf;font-weight:650;text-underline-offset:3px}
